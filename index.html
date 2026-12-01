@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deck-cember</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Deck-cember</h1>
+    <div class="layout">
+      <div class="leftcol">
+        <section class="section">
+          <div class="section-head"><h2>Commanders &amp; companion</h2><span class="hint">Choose one or two commanders and an optional companion</span></div>
+          <div class="commander-row" id="commanders"></div>
+        </section>
+        <section class="section">
+          <div class="section-head"><h2>10 cards</h2><span class="hint">Choose cards that exemplify the deck</span></div>
+          <div class="examples" id="examples"></div>
+        </section>
+        <section class="section">
+          <div class="fields">
+            <div class="field"><label for="description">Description</label><textarea id="description" placeholder="What does the deck do?"></textarea></div>
+            <div class="field"><label for="link">Deck link (optional)</label><input id="link" type="url" placeholder="Archidekt or Moxfield URL"></div>
+          </div>
+        </section>
+      </div>
+      <aside class="section">
+        <h2 class="output-title">Output</h2>
+        <p class="output-hint">Preview and copy the post for your group chat.</p>
+        <div class="output-actions">
+          <button id="copy-text">Copy text</button>
+          <button id="copy-png">Copy cards as PNG</button>
+          <button class="reset" id="reset">Reset</button>
+        </div>
+        <div class="preview" id="preview"></div>
+      </aside>
+    </div>
+  </main>
+  <div class="modal" id="modal" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="search-title"><div class="dialog-head"><h2 id="search-title">Search cards</h2><button class="close" id="close" aria-label="Close">×</button></div><div class="searchbar" id="search-controls"><input id="search-input" placeholder="Card name or rules text" autocomplete="off"><button id="search">Search</button></div><button id="back-search" hidden style="margin-top:8px">← Back to search</button><p class="note" id="search-note">Select a card image to add it to the deck.</p><div class="results" id="results"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <div id="export-stage"><h2 class="export-title" id="export-title">Deck-cember</h2><div class="export-leaders" id="export-leaders"></div><div class="export-cards" id="export-cards"></div></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
