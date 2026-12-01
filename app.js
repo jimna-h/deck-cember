@@ -115,7 +115,7 @@ function render() {
   commanderSlots.replaceChildren(
     createSlot(state.commanders[0], 'commander0', 'Commander'),
     createSlot(state.commanders[1], 'commander1', 'Second commander'),
-    createSlot(state.companion, 'companion', 'Companion (optional)'),
+    createSlot(state.companion, 'companion', 'Companion'),
   );
 
   const exampleSlots = $('examples');
@@ -228,7 +228,7 @@ async function searchCards() {
 
 function backToSearch() {
   $('search-title').textContent = activeSlot === 'companion'
-    ? 'Choose Companion (optional)'
+    ? 'Choose Companion'
     : 'Search cards';
   $('back-search').hidden = true;
   $('search-controls').hidden = activeSlot === 'companion';
