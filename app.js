@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'deckcember-v2';
+const STORAGE_KEY = 'deckcember-v3';
 
 const emptyState = () => ({
   commanders: [null, null],
